@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.zip
+python-installer.exe
+*.jpg
+*.png
+.env
+experiment-results.json
